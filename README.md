@@ -7,7 +7,7 @@
 </div>
 
 ---
-
+َ
 ## 🎯 About Me
 
 I'm a passionate **AI Specialist** and **Algorithm Developer** with a strong focus on competitive programming and artificial intelligence. My expertise spans across multiple domains including machine learning, data structures, algorithm optimization, and innovative AI solutions.
