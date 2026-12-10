@@ -67,37 +67,6 @@
 
 </div>
 
----
-
-### 📊 GitHub & Coding Analytics
-
-<div align="center">
-
-  <!-- Streak Stats Card -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=melikakhaledimofrad-source&theme=radical&hide_border=true&background=0D1117&ring=BD93F9&fire=FF79C6&currStreakLabel=BD93F9" alt="Melika's Streak" width="49%" />
-
-  <!-- GitHub Stats Card -->
-  <img src="https://github-readme-stats.vercel.app/api?username=melikakhaledimofrad-source&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=FF79C6&text_color=E6EDF3" alt="Melika's GitHub Stats" width="49%" />
-
-  <br />
-
-  <!-- Top Languages Card -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melikakhaledimofrad-source&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=BD93F9&text_color=E6EDF3" alt="Top Languages" width="49%" />
-
-  <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=melikakhaledimofrad-source&theme=dracula&hide_border=true&bg_color=0D1117&color=BD93F9&line=FF79C6&point=50FA7B&area=true" alt="Activity Graph" width="98%" />
-
-</div>
-
----
-
-### 🐍 Contribution Activity
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/melikakhaledimofrad-source/melikakhaledimofrad-source/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</div>
-
----
 
 ### 🚀 Highlighted Repositories
 
