@@ -1,179 +1,115 @@
-# Hi, I'm Melika 👋
+<div align="center">
 
-**Software Engineering Student | Founder of Petryn | Full-Stack Developer**
+  <!-- Typing Animation Header -->
+  <a href="https://github.com/melikakhaledimofrad-source">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&multiline=true&width=750&height=90&lines=Hi+there%2C+I'm+Melika+%F0%9F%91%8B;Software+Engineering+Student+%7C+AI+%26+ML+Explorer;Founder+of+Petryn+%F0%9F%90%BE" alt="Typing SVG" />
+  </a>
 
-Passionate about building intelligent software products that solve real-world challenges. I combine full-stack development, machine learning, and data analytics to create practical, data-driven applications. Currently exploring how AI and automation can transform user experiences.
+  <p align="center">
+    <strong>Software Engineering Student &bull; Founder of <a href="https://petryn.ir">Petryn</a> &bull; Exploring AI, ML & Data Analytics</strong>
+  </p>
 
----
+  <p align="center">
+    <i>"Crafting data-driven systems, full-stack experiences, and AI solutions that solve real-world problems."</i>
+  </p>
 
-## 🎯 What I Do
+  <!-- Quick Badges / Links -->
+  <p align="center">
+    <a href="https://petryn.ir" target="_blank">
+      <img src="https://img.shields.io/badge/Live_Project-Petryn.ir-7928CA?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Petryn Website" />
+    </a>
+    <a href="https://github.com/melikakhaledimofrad-source?tab=repositories">
+      <img src="https://img.shields.io/badge/Explore-My_Projects-1F2428?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
+    </a>
+  </p>
 
-I build end-to-end software solutions with a focus on:
-- **Full-Stack Development**: Creating responsive, user-centered web applications
-- **Machine Learning**: Designing and implementing predictive models and recommendation systems  
-- **Data Analytics**: Transforming raw data into actionable insights through exploratory analysis and visualization
-- **AI-Powered Products**: Developing intelligent applications that enhance user value
-
----
-
-## 🚀 Featured Project: Petryn
-
-**Intelligent, All-in-One Pet Management Platform**
-
-An AI-powered ecosystem designed to make pet care more accessible, organized, and data-informed.
-
-**Key Features:**
-- 📊 Smart health dashboard with analytics and insights
-- 🤖 AI-powered recommendations for nutrition, health, and wellness
-- 📱 Cross-platform experience (Web + Mobile)
-- 🔍 Real-time monitoring and predictive alerts
-- 📈 Comprehensive data visualization and reporting
-
-[Explore Petryn](https://petryn.ir) | [GitHub Repository](https://github.com/melikakhaledimofrad-source/Petryn)
+</div>
 
 ---
 
-## 💼 Areas of Expertise
+### 🌟 About Me
 
-### Machine Learning & AI
-- Supervised and unsupervised learning algorithms
-- Classification and regression models
-- Recommendation systems and collaborative filtering
-- Model evaluation, tuning, and deployment
-- **Applications**: Credit risk analysis, income prediction, customer behavior modeling
-
-### Data Analytics & Visualization
-- Exploratory Data Analysis (EDA)
-- Statistical analysis and hypothesis testing
-- Data visualization and dashboard creation
-- Time-series analysis and forecasting
-- **Tools**: Pandas, NumPy, Matplotlib, Seaborn, Plotly
-
-### Full-Stack Development
-- Frontend: React, HTML5, CSS3, JavaScript
-- Backend: Python, Node.js, RESTful APIs
-- Database: MySQL, SQL optimization
-- Responsive design and UX principles
-
-### Automation & Workflows
-- n8n workflow automation and integration
-- API integration and data pipelines
-- Process automation and task scheduling
+- 🎓 **Education:** Software Engineering Student passionate about building intelligent software & data-driven ecosystems.
+- 🐾 **Founder & Lead at [Petryn](https://petryn.ir):** Architecting an all-in-one pet-care and health management platform powered by smart assistant features.
+- 🧠 **AI & ML Exploration:** Focusing on Machine Learning algorithms, recommendation systems, exploratory data analytics, and predictive modeling.
+- ⚡ **Automation Enthusiast:** Designing streamlined workflows and orchestrations using **n8n**.
+- 💡 **Philosophy:** Bridging the gap between robust software engineering and smart machine learning pipelines.
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack & Tooling
 
-**Languages:** Python • JavaScript • SQL
+<div align="center">
 
-**Data Science & ML:** Pandas • NumPy • scikit-learn • Jupyter Notebook • Matplotlib • Seaborn
+  <!-- Programming Languages -->
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 
-**Web Development:** React • HTML5 • CSS3 • Node.js • REST APIs
+  <br />
 
-**Databases:** MySQL • SQL
+  <!-- Data Science & AI -->
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 
-**Tools & Platforms:** n8n • Git • GitHub • Jupyter Notebook • VS Code
+  <br />
 
----
+  <!-- Workflow & Dev Tools -->
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
 
-## 📂 Notable Projects
-
-### 1. **Machine Learning Portfolio**
-A comprehensive learning journey documenting ML algorithms, implementations, and practical applications.
-- Step-by-step algorithm implementations
-- Real-world project examples
-- Recommendation system development
-
-[Explore Repository](https://github.com/melikakhaledimofrad-source/machine-learning-portfolio)
-
-### 2. **Data Analytics: Avocado Price Analysis**
-End-to-end analysis of avocado market trends and pricing patterns.
-- Price trend analysis across regions
-- Seasonal patterns and demand forecasting
-- Statistical insights and visualizations
-
-[Explore Repository](https://github.com/melikakhaledimofrad-source/data-analytics-avocado)
-
-### 3. **Credit Card Approval Prediction**
-Predictive modeling for credit risk assessment and approval decisions.
-- Classification model development
-- Feature engineering and selection
-- Risk profile analysis and insights
-
-[Explore Repository](https://github.com/melikakhaledimofrad-source/CreditCardApprovalPrediction_analytic)
-
-### 4. **Adult Census Income Analysis**
-Exploratory analysis examining relationships between demographic factors and income levels.
-- Education, occupation, and age impact analysis
-- Working hours vs. income correlation
-- Predictive modeling for income brackets
-
-[Explore Repository](https://github.com/melikakhaledimofrad-source/data-analytics-AdultCensusIncome)
-
-### 5. **n8n Workflows Collection**
-Curated collection of automation workflows from beginner to advanced implementations.
-- API integrations and data pipelines
-- Task automation and scheduling
-- Practical integration examples
-
-[Explore Repository](https://github.com/melikakhaledimofrad-source/n8n-workflows-collection)
+</div>
 
 ---
 
-## 📊 My Interests
+### 📊 GitHub & Coding Analytics
 
-✨ **Currently Exploring:**
-- Advanced machine learning architectures (Neural Networks, Deep Learning)
-- Large Language Models (LLMs) and AI applications
-- Cloud-native development and scalable systems
-- Real-time data processing and analytics
-- Product development and startup growth
+<div align="center">
 
----
+  <!-- Streak Stats Card -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=melikakhaledimofrad-source&theme=radical&hide_border=true&background=0D1117&ring=BD93F9&fire=FF79C6&currStreakLabel=BD93F9" alt="Melika's Streak" width="49%" />
 
-## 🎓 Learning & Development
+  <!-- GitHub Stats Card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=melikakhaledimofrad-source&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=FF79C6&text_color=E6EDF3" alt="Melika's GitHub Stats" width="49%" />
 
-My continuous learning journey focuses on:
-- Advanced ML algorithms and techniques
-- Production-level ML deployment
-- Cloud platforms (AWS, GCP, Azure)
-- System design and scalability
-- Product management and user-centered design
+  <br />
 
----
+  <!-- Top Languages Card -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melikakhaledimofrad-source&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=BD93F9&text_color=E6EDF3" alt="Top Languages" width="49%" />
 
-## 🤝 Let's Connect
+  <!-- Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=melikakhaledimofrad-source&theme=dracula&hide_border=true&bg_color=0D1117&color=BD93F9&line=FF79C6&point=50FA7B&area=true" alt="Activity Graph" width="98%" />
 
-I'm always interested in discussing data-driven solutions, machine learning applications, and innovative software products.
-
-📧 **Email:** [melikakhaledimofrad@gmail.com](mailto:melikakhaledimofrad@gmail.com)
-
-🔗 **Links:**
-- [Petryn Platform](https://petryn.ir)
-- [LinkedIn](#)
-- [Twitter](#)
-- [Personal Website](#)
+</div>
 
 ---
 
-## 📈 GitHub Stats
+### 🐍 Contribution Activity
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=melikakhaledimofrad-source&theme=dark)
-
-![Top Languages](https://github-readme-stats.herokuapp.com/api/top-langs/?user=melikakhaledimofrad-source&layout=compact&theme=dark)
+<div align="center">
+  <img src="https://raw.githubusercontent.com/melikakhaledimofrad-source/melikakhaledimofrad-source/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</div>
 
 ---
 
-## 💡 Philosophy
+### 🚀 Highlighted Repositories
 
-I believe in building software that matters—products that solve real problems, improve lives, and are grounded in data and user insights. Every project is an opportunity to learn, innovate, and contribute meaningfully.
-
-**Let's build something great together!** 🚀
+| Project | Description | Core Stack |
+| :--- | :--- | :--- |
+| 🐾 **[Petryn](https://github.com/melikakhaledimofrad-source/Petryn)** | Intelligent, all-in-one pet management ecosystem with smart assistant capabilities. | Full-Stack &bull; AI Integration |
+| 🧠 **[machine-learning-portfolio](https://github.com/melikakhaledimofrad-source/machine-learning-portfolio)** | Applied algorithms, recommendation systems, and structured ML workflows. | Python &bull; Scikit-Learn &bull; Jupyter |
+| 💳 **[CreditCardApprovalPrediction](https://github.com/melikakhaledimofrad-source/CreditCardApprovalPrediction_analytic)** | Risk assessment, demographic profiling, and financial default modeling. | EDA &bull; Predictive Modeling |
+| ⚡ **[n8n-workflows-collection](https://github.com/melikakhaledimofrad-source/n8n-workflows-collection)** | Automated workflows, pipelines, and seamless developer integrations. | n8n &bull; Automation |
 
 ---
 
 <div align="center">
-
-**Made with ❤️ | Building the future of intelligent software**
-
+  <sub>Designed with 💜 by Melika &bull; Let's build something impactful together!</sub>
 </div>
