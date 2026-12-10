@@ -118,7 +118,7 @@ I'm a **Software Engineering student** who treats code as a tool for solving mea
 
 ### 📈 Currently Learning & Next Milestones
 
-- 🎯 **Deep Learning foundations** — neural networks, CNNs, and transfer learning for vision tasks
+- 🎯 ** ML & DL foundations** — neural networks, CNNs, and transfer learning for vision tasks
 - 🧪 **Model deployment** — moving from notebooks to APIs and production services (FastAPI-style serving)
 - 🗄️ **Data engineering habits** — cleaner pipelines, schema design, and reproducible experiments
 - 🐾 **Scaling Petryn** — richer assistant logic, better personalization, stronger data model
