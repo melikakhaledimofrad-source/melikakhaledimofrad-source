@@ -6,7 +6,7 @@
   </a>
 
   <p align="center">
-    <strong>Software Engineering Student &bull; Founder of <a href="https://petryn.ir">Petryn</a> &bull; Exploring AI, ML & Data Analytics</strong>
+    <strong>Software Engineering Student &bull; Founder of <a href="https://www.petryn.ir/">Petryn</a> &bull; Exploring AI, ML & Data Analytics</strong>
   </p>
 
   <p align="center">
