@@ -108,10 +108,11 @@ I'm a **Software Engineering student** who treats code as a tool for solving mea
 | :--- | :--- | :--- | :--- |
 | 🐾 **[Petryn](https://github.com/melikakhaledimofrad-source/Petryn)** | Pet care data is scattered and reactive | Full product: unified profiles, health tracking, smart assistant layer | Full-Stack &bull; AI Integration |
 | 🧠 **[machine-learning-portfolio](https://github.com/melikakhaledimofrad-source/machine-learning-portfolio)** | Learning ML theory without shipping it | Applied algorithms, recommendation logic, end-to-end ML workflows | Python &bull; Scikit-Learn &bull; Jupyter |
+| ⚡ **[n8n-workflows-collection](https://github.com/melikakhaledimofrad-source/n8n-workflows-collection)** | Repetitive manual integration work | Modular automation pipelines for triggers, routing, and API sync | n8n &bull; Automation |
 | 💳 **[CreditCardApprovalPrediction](https://github.com/melikakhaledimofrad-source/CreditCardApprovalPrediction_analytic)** | Manual credit risk screening is slow and biased | Predictive pipeline for approval/default risk with demographic profiling | EDA &bull; Feature Engineering &bull; Modeling |
 | 📊 **[AdultCensusIncome Analysis](https://github.com/melikakhaledimofrad-source/data-analytics-AdultCensusIncome)** | Raw census data hides socioeconomic patterns | Structured EDA on income drivers: education, occupation, demographics | Pandas &bull; Statistical Analysis |
 | 🥑 **[Avocado Market Analytics](https://github.com/melikakhaledimofrad-source/data-analytics-avocado)** | Price trends are hard to read across regions | Regional and time-series pricing analysis with clear visual narratives | Time Series &bull; Visualization |
-| ⚡ **[n8n-workflows-collection](https://github.com/melikakhaledimofrad-source/n8n-workflows-collection)** | Repetitive manual integration work | Modular automation pipelines for triggers, routing, and API sync | n8n &bull; Automation |
+
 
 ---
 
@@ -125,20 +126,6 @@ I'm a **Software Engineering student** who treats code as a tool for solving mea
 
 ---
 
-### 📊 GitHub Activity
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=melikakhaledimofrad-source&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=FF79C6&text_color=E2E8F0&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=melikakhaledimofrad-source&hide_border=true&background=0D1117&ring=BD93F9&fire=FF79C6&currStreakLabel=BD93F9&sideLabels=E2E8F0&dates=8B949E" alt="Streak Stats" width="48%" />
-
-  <br/><br/>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melikakhaledimofrad-source&layout=compact&hide_border=true&bg_color=0D1117&title_color=BD93F9&text_color=E2E8F0&langs_count=8" alt="Top Languages" width="55%" />
-
-</div>
-
----
 
 <div align="center">
 
